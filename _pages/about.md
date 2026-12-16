@@ -22,6 +22,8 @@ announcements:
   limit:  # leave blank to include all the news in the `_news` folder
 ---
 
+To see the work my students and I are doing please check out my lab website coming out this winter. 
+
 I am an experimental roboticist working at the intersection of Robotics, Complex Systems Theory and Dynamical Systems Theory.
 I have interests in the full range of multi agent systems (both embodied robots and non-embodied agents), e.g., teams with sophisticated capabilities and coordinated task strategies, or collectives demonstrating emergent behavior.
 Throughout my research I have experimented with unmanned ground vehicles (UGVs), unmanned aerial vehicles (UAVs), and unmanned surface vehicles (USVs).
