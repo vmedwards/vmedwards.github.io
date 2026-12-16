@@ -4,7 +4,7 @@ title: about
 permalink: /
 subtitle: Assistant Professor in Robotics, Systems, and Controls
 
-<a href=""> Lab Website Coming Soon</a> 
+Lab Website Coming Soon 
 
 <a href="https://www.unh.edu/ceps/mechanical-engineering">Department of Mechanical Engineering</a> 
 
