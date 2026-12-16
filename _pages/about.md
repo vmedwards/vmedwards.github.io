@@ -7,13 +7,12 @@ subtitle: >
   <a href="https://www.unh.edu/ceps/mechanical-engineering">Department of Mechanical Engineering</a><br>
   <a href="https://www.unh.edu/ceps">College of Engineering and Physical Sciences</a> ·
   <a href="https://www.unh.edu">University of New Hampshire</a>
-
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Kingsbury Hall </p>
+    <p>Kingsbury Hall</p>
     <p>33 Academic Way</p>
     <p>Durham, NH 03824</p>
 
@@ -23,7 +22,7 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit:  # leave blank to include all the news in the `_news` folder
+  limit: # leave blank to include all the news in the `_news` folder
 ---
 
 To see the work my students and I are doing please check out my lab website coming out this winter. 
