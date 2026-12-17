@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  Assistant Professor in Robotics, Systems, and Controls<br> <a href="https://www.unh.edu/ceps/mechanical-engineering">Department of Mechanical Engineering</a><br><a href="https://www.unh.edu/ceps">College of Engineering and Physical Sciences</a> ·<a href="https://www.unh.edu">University of New Hampshire</a>
+  Assistant Professor in Robotics, Systems, and Controls<br> <a href="https://www.unh.edu/person/victoria-edwards">Department of Mechanical Engineering</a><br><a href="https://www.unh.edu/ceps">College of Engineering and Physical Sciences</a> ·<a href="https://www.unh.edu">University of New Hampshire</a>
 
 profile:
   align: right
